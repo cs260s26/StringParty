@@ -8,8 +8,10 @@ public class Main {
 
         StringManipulator manipulator = new StringManipulator(input);
 
-        manipulator.aToAt();
+        //manipulator.aToAt();
         manipulator.appendExclaim();
+
+        manipulator.andtoAnd();
 
         System.out.println(manipulator);
     }
