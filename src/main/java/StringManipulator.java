@@ -15,5 +15,10 @@ public class StringManipulator {
 
     public void appendExclaim() {
         string = string + "!!!";
+
+    public void addPrefix() {
+    string = "Start of string ==> " + string;
+    }
+        
     }
 }
