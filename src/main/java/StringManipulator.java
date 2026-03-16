@@ -16,4 +16,6 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void sToADollarSign() { string = string.replace("s", "$"); }
 }
