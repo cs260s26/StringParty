@@ -16,4 +16,6 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void lTo1() {string = string.replaceAll("l", "1");}
 }
