@@ -16,4 +16,14 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void reverseString(){
+        String reverse = "";
+        char letter;
+        for(int i = string.length() - 1; i >= 0; i--){
+            letter = string.charAt(i);
+            reverse = reverse + letter;
+        }
+        string = reverse;
+    }
 }
