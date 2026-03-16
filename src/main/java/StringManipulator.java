@@ -16,4 +16,10 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void makeUppercase() {
+        string = string.toUpperCase();
+    }
 }
+
+
