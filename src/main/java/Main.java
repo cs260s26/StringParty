@@ -10,6 +10,7 @@ public class Main {
 
         manipulator.aToAt();
         manipulator.appendExclaim();
+        manipulator.oToZero();
 
         System.out.println(manipulator);
     }

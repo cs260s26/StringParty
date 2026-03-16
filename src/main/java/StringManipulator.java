@@ -16,4 +16,6 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void oToZero() { string = string.replaceAll("o", "0"); }
 }
