@@ -16,4 +16,9 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void vowelsToUppercase() {string = string.replace("a", "A")
+            .replace("e","E").replace("i", "I")
+            .replace("o","O").replace("u","U");
+    }
 }
