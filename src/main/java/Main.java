@@ -10,6 +10,7 @@ public class Main {
 
         manipulator.aToAt();
         manipulator.appendExclaim();
+        manipulator.reverseString(); //new method
 
         System.out.println(manipulator);
     }
