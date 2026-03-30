@@ -16,4 +16,8 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+
+    public void abc() {string = string + " abcdefghijklmnopqrstuvwxyz there is the abc i did it";}
+
+    public void examPractice() { string = string + " Ignore please.";}
 }
