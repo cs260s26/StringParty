@@ -10,7 +10,7 @@ public class Main {
 
         manipulator.aToAt();
         manipulator.appendExclaim();
-
+        manipulator.appendPeriods();
         System.out.println(manipulator);
     }
 }
