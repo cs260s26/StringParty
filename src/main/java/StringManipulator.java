@@ -16,4 +16,7 @@ public class StringManipulator {
     public void appendExclaim() {
         string = string + "!!!";
     }
+    public void appendPeriods() {
+        string = string + "...";
+    }
 }
